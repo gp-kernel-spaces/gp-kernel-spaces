@@ -1,0 +1,11 @@
+13 cases, 78 data sets
+CR|ml|150       mean prediction: median over cases 0.0081, range [1.2e-06, 0.022] | share of data sets above 0.1 sd: 0.03 | NLPD: median 0.0624
+HH|ml|150       mean prediction: median over cases 0.204, range [0.026, 0.99] | share of data sets above 0.1 sd: 0.69 | NLPD: median 9.36
+HH|eta|150      mean prediction: median over cases 0.00428, range [1.4e-05, 0.3] | share of data sets above 0.1 sd: 0.14 | NLPD: median 0.0488
+HH|ridge|150    mean prediction: median over cases 0.0767, range [0.013, 0.47] | share of data sets above 0.1 sd: 0.49 | NLPD: median 3.09
+CR|ml|1000      mean prediction: median over cases 0.00862, range [1.2e-06, 0.092] | share of data sets above 0.1 sd: 0.05 | NLPD: median 0.0139
+HH|ml|1000      mean prediction: median over cases 0.188, range [0.016, 1] | share of data sets above 0.1 sd: 0.65 | NLPD: median 28.4
+HH|eta|1000     mean prediction: median over cases 0.000373, range [1.4e-05, 0.37] | share of data sets above 0.1 sd: 0.13 | NLPD: median 0.00394
+HH|ridge|1000   mean prediction: median over cases 0.108, range [0.0023, 0.47] | share of data sets above 0.1 sd: 0.50 | NLPD: median 7.42
+150 matrix penalty less sensitive than ridge: 0.82 [0.76, 0.88] | cases 11 of 13
+1000 matrix penalty less sensitive than ridge: 0.87 [0.81, 0.94] | cases 12 of 13

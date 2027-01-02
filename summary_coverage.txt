@@ -1,0 +1,25 @@
+{('beam', '3'): 20, ('beam', '6'): 20, ('borehole', '3'): 20, ('borehole', '6'): 20, ('cars', '3'): 20, ('cars', '6'): 20, ('f1', '3'): 20, ('f1', '6'): 20, ('f2', '3'): 20, ('f2', '6'): 20, ('piston', '3'): 20, ('piston', '6'): 20, ('servo', '3'): 20}
+reproduced NLPD: share |diff|<1e-6: 1.0000, max 2.9e-11
+I              coverage 0.928 [0.922, 0.934] | 3 per level 0.92, 6: 0.94 | noise at bound 0.66 | min eig<1e-6: 0.00
+CR|ml|0        coverage 0.834 [0.825, 0.843] | 3 per level 0.78, 6: 0.90 | noise at bound 0.31 | min eig<1e-6: 0.70
+CR|eta|2       coverage 0.885 [0.877, 0.892] | 3 per level 0.87, 6: 0.90 | noise at bound 0.62 | min eig<1e-6: 0.00
+CR|eta|sel     coverage 0.879 [0.871, 0.887] | 3 per level 0.86, 6: 0.90 | noise at bound 0.55 | min eig<1e-6: 0.07
+CRs|ml|0       coverage 0.792 [0.779, 0.804] | 3 per level 0.71, 6: 0.89 | noise at bound 0.60 | min eig<1e-6: 0.00
+CRs|eta|2      coverage 0.876 [0.867, 0.885] | 3 per level 0.86, 6: 0.90 | noise at bound 0.72 | min eig<1e-6: 0.00
+CRs|eta|sel    coverage 0.888 [0.879, 0.897] | 3 per level 0.88, 6: 0.90 | noise at bound 0.70 | min eig<1e-6: 0.00
+CRs|ridge|2    coverage 0.905 [0.897, 0.912] | 3 per level 0.90, 6: 0.91 | noise at bound 0.71 | min eig<1e-6: 0.00
+CRs|ridge|sel  coverage 0.899 [0.891, 0.906] | 3 per level 0.89, 6: 0.91 | noise at bound 0.70 | min eig<1e-6: 0.00
+F2|ml|0        coverage 0.696 [0.677, 0.713] | 3 per level 0.55, 6: 0.87 | noise at bound 0.73 | min eig<1e-6: 0.00
+F2|eta|2       coverage 0.835 [0.824, 0.844] | 3 per level 0.79, 6: 0.88 | noise at bound 0.70 | min eig<1e-6: 0.00
+F2|eta|sel     coverage 0.886 [0.876, 0.895] | 3 per level 0.87, 6: 0.90 | noise at bound 0.74 | min eig<1e-6: 0.00
+F2|ridge|2     coverage 0.906 [0.899, 0.912] | 3 per level 0.90, 6: 0.92 | noise at bound 0.74 | min eig<1e-6: 0.00
+F2|ridge|sel   coverage 0.904 [0.897, 0.911] | 3 per level 0.90, 6: 0.91 | noise at bound 0.73 | min eig<1e-6: 0.00
+HH|ml|0        coverage 0.522 [0.504, 0.539] | 3 per level 0.32, 6: 0.75 | noise at bound 0.26 | min eig<1e-6: 1.00
+HH|eta|2       coverage 0.731 [0.716, 0.744] | 3 per level 0.68, 6: 0.79 | noise at bound 0.47 | min eig<1e-6: 0.10
+HH|eta|sel     coverage 0.873 [0.860, 0.884] | 3 per level 0.86, 6: 0.89 | noise at bound 0.68 | min eig<1e-6: 0.06
+HH|ridge|2     coverage 0.573 [0.558, 0.588] | 3 per level 0.40, 6: 0.78 | noise at bound 0.30 | min eig<1e-6: 0.85
+HH|ridge|sel   coverage 0.803 [0.791, 0.815] | 3 per level 0.82, 6: 0.78 | noise at bound 0.57 | min eig<1e-6: 0.44
+CR preset - ML 0.051 [0.042, 0.060]
+CRs preset - ML 0.084 [0.073, 0.096]
+F2 preset - ML 0.139 [0.123, 0.157]
+HH preset - ML 0.209 [0.187, 0.230]

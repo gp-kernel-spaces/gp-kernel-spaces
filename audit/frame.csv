@@ -1,0 +1,148 @@
+rank,arxiv,date,title
+1,2501.14616,2025-01-24,QuIP: Experimental design for expensive simulators with many Qualitative factors via Integer Programming
+2,2401.17898,2024-01-31,Multitask methods for predicting molecular properties from heterogeneous data
+3,2603.20962,2026-03-21,Integrative Learning of Dynamically Evolving Multiplex Graphs and Nodal Attributes Using Neural Network Gaussian Processes with an Application to Dynamic Terrorism Graphs
+4,2506.02337,2025-06-03,Discovery of Probabilistic Dirichlet-to-Neumann Maps on Graphs
+5,2611.18744,2026-11-11,Neural Latent Gaussian Process for 3D reconstruction of Mouse Brain Lipids
+6,2308.04700,2023-08-09,BOPIM: Bayesian Optimization for influence maximization on temporal networks
+7,2609.30150,2026-09-24,Graph-Based Inference and Topology-Aware Multi-Agent Reinforcement Learning for Large-Scale Railway Network Management
+8,2308.01295,2023-08-02,A parsec-scale Galactic 3D dust map out to 1.25 kpc from the Sun
+9,2512.05092,2025-12-04,Foundations of Diffusion Models in General State Spaces: A Self-Contained Introduction
+10,2302.14578,2023-02-28,Interactive Segmentation as Gaussian Process Classification
+11,2506.04813,2025-06-05,Distributional encoding for Gaussian process regression with qualitative inputs
+12,2405.16541,2024-05-26,Variance-Reducing Couplings for Random Features
+13,2512.18066,2025-12-19,Gradient-enhancement and Gradient Predictions for Deep Gaussian Process Modeling of Expensive Computer Experiments
+14,2511.07734,2025-11-11,Global Optimization on Graph-Structured Data via Gaussian Processes with Spectral Representations
+15,2308.15370,2023-08-29,Multi-Response Heteroscedastic Gaussian Process Models and Their Inference
+16,2505.16755,2025-05-22,Multi-Output Gaussian Processes for Graph-Structured Data
+17,2306.03770,2023-06-06,Graph Classification Gaussian Processes via Spectral Features
+18,2410.18424,2024-10-24,A Causal Graph-Enhanced Gaussian Process Regression for Modeling Engine-out NOx
+19,2511.15822,2025-11-19,Atlas Gaussian processes on restricted domains and point clouds
+20,2601.02305,2026-01-05,Statistical Inference for Rates of Change in Spatial Processes over Riemannian Manifolds
+21,2506.06907,2025-06-07,Uncertainty Estimation on Graphs with Structure Informed Stochastic Partial Differential Equations
+22,2303.06799,2023-03-13,Gaussian Process on the Product of Directional Manifolds
+23,2609.09407,2026-09-08,Balancing Expressivity and Overfitting in Quantum Gaussian Process Regression
+24,2409.10802,2024-09-17,Bayesian Optimal Experimental Design for Robot Kinematic Calibration
+25,2310.08176,2023-10-12,Infinite Width Graph Neural Networks for Node Regression/ Classification
+26,2604.27967,2026-04-30,Differentiable latent structure discovery for interpretable forecasting in clinical time series
+27,2605.02409,2026-05-04,Inducing Permutation Invariant Priors in Bayesian Optimization for Carbon Capture and Storage Applications
+28,2310.20581,2023-10-31,Stochastic Gradient Descent for Gaussian Processes Done Right
+29,2412.09183,2024-12-12,Dimensionality Reduction Techniques for Global Bayesian Optimisation
+30,2510.06181,2025-10-07,Conformalized Gaussian processes for online uncertainty quantification over graphs
+31,2601.00461,2026-01-01,Laplacian Kernelized Bandit
+32,2607.10167,2026-07-11,Gaussian-process evidence for a stochastic-variability transition in the recovering corona of 1ES 1927+654
+33,2304.05528,2023-04-11,Neural network Gaussian processes as efficient models of potential energy surfaces for polyatomic molecules
+34,2602.16328,2026-02-18,A general framework for modeling Gaussian process with qualitative and quantitative factors
+35,2609.31697,2026-09-18,Video Captioning in Low-Light Conditions through Efficient Uncertainty-Aware Caption Correction
+36,2503.02978,2025-03-04,Integrating Predictive and Generative Capabilities by Latent Space Design via the DKL-VAE Model
+37,2402.06525,2024-02-09,Flexible Infinite-Width Graph Convolutional Neural Networks
+38,2505.17393,2025-05-23,Spectral Mixture Bayesian Optimization for Heterogeneous Mixed-Variable Experimental Design
+39,2512.07329,2025-12-08,Two-dimensional RMSD projections for reaction path visualization and validation
+40,2501.02565,2025-01-05,Efficient Graph Condensation via Gaussian Process
+41,2306.14916,2023-06-20,Uncertainty Estimation for Molecules: Desiderata and Methods
+42,2410.10546,2024-10-14,Graph Classification Gaussian Processes via Hodgelet Spectral Features
+43,2610.01910,2026-10-01,Robot Learning on Discrete Surfaces: Theory and Applications
+44,2606.22601,2026-06-21,Scalable Bayesian Additive Models for Stellar Flare Detection via Amortized Gaussian Process Inference and Hidden Markov Models
+45,2505.18072,2025-05-23,Recovering Hidden Degrees of Freedom Using Gaussian Processes
+46,2302.02482,2023-02-05,Continuously Indexed Graphical Models
+47,2511.20322,2025-11-25,Modified Equations for Stochastic Optimization
+48,2301.12581,2023-01-29,Intrinsic Bayesian Optimisation on Complex Constrained Domain
+49,2410.03003,2024-10-03,Gaussian Processes simplify differential equations
+50,2609.21085,2026-09-17,Triply-Scalable Equivariant Gaussian Process Modeling
+51,2611.09247,2026-11-06,Practical Non-Stationary Graph Gaussian Processes
+52,2603.21144,2026-03-22,Time-adaptive infinite-dimensional Gaussian process regression on manifolds
+53,2509.07280,2025-09-08,Learning Generalized Hamiltonian Dynamics with Stability from Noisy Trajectory Data
+54,2306.14206,2023-06-25,Weisfeiler-Lehman Graph Kernel Method: A New Approach to Weak Chemical Tagging
+55,2609.03576,2026-09-03,SALTED: a symmetry-adapted machine-learning program for predicting electron-densities in molecules and materials
+56,2612.12893,2026-12-08,KDBoost: Probabilistic Boosting with Domain Kernels for Interpretable Scientific Prediction
+57,2605.05523,2026-05-06,Permutation-preserving Functions and Neural Vecchia Covariance Kernels
+58,2607.02103,2026-07-02,"Structured Gaussian Processes for Uncertainty-Aware Classification of High-Dimensional, Small-Sampled Omics Data"
+59,2405.17412,2024-05-27,Towards One Model for Classical Dimensionality Reduction: A Probabilistic Perspective on UMAP and t-SNE
+60,2301.06533,2023-01-16,Intrinsic Gaussian Process on Unknown Manifolds with Probabilistic Metrics
+61,2409.11535,2024-09-17,Balancing Optimality and Diversity: Human-Centered Decision Making through Generative Curation
+62,2509.15244,2025-09-17,"Kernel Model Validation: How To Do It, And Why You Should Care"
+63,2403.09758,2024-03-14,Reconstructing Blood Flow in Data-Poor Regimes: A Vasculature Network Kernel for Gaussian Process Regression
+64,2610.23776,2026-10-16,Active Learning for Interatomic Potentials: A Review of Uncertainty-Driven Data Efficiency
+65,2612.32693,2026-12-20,Deep Generative Modeling for Functional Data: A Variational Autoencoder Approach
+66,2504.21527,2025-04-30,Low-rank computation of the posterior mean in Multi-Output Gaussian Processes
+67,2312.01166,2023-12-02,Enhanced spatial modeling on linear networks using Gaussian Whittle-Matérn fields
+68,2608.11917,2026-08-12,A Factor Graph Approach to Scalable Multi-Output Gaussian Process Regression
+69,2601.06655,2026-01-10,Physics-constrained Gaussian Processes for Predicting Shockwave Hugoniot Curves
+70,2601.06462,2026-01-10,Physics-Informed Gaussian Process Regression for Solving Eigenvalue Problems of Linear Differential Operators
+71,2612.02634,2026-12-01,Exact Evaluation and Optimization of the G-Criterion for Categorical Experimental Design: An Integer Programming Approach
+72,2512.17696,2025-12-19,Spatially-informed transformers: Injecting geostatistical covariance biases into self-attention for spatio-temporal forecasting
+73,2410.16420,2024-10-21,BI-EqNO: Generalized Approximate Bayesian Inference with an Equivariant Neural Operator Framework
+74,2502.11680,2025-02-17,Spectral structure learning for clinical time series
+75,2411.06314,2024-11-09,Shared-Endpoint Correlations and Hierarchy in Random Flows on Graphs
+76,2401.00510,2023-12-31,Smoothness Estimation for Whittle-Matérn Processes on Closed Riemannian Manifolds
+77,2304.08489,2023-04-17,"A statistical model of stellar variability. I. FENRIR: a physics-based model of stellar activity, and its fast Gaussian process approximation"
+78,2301.03853,2023-01-10,Global descriptors of a water molecule for machine learning of potential energy surfaces
+79,2410.10649,2024-10-14,Vecchia Gaussian Processes: on probabilistic and statistical properties
+80,2611.10864,2026-11-07,Stochastic Port-Hamiltonian Gaussian Processes for Learning from Noisy Dynamics on Lie Groups
+81,2606.02777,2026-06-01,Emulators for Large-scale Computer Experiments with Quantitative and Qualitative Inputs
+82,2506.17634,2025-06-21,Scalable Machine Learning Algorithms using Path Signatures
+83,2607.09645,2026-07-10,Deep Gaussian Processes on Directed Acyclic Graphs
+84,2502.00838,2025-02-02,System Architecture Optimization Strategies: Dealing with Expensive Hierarchical Problems
+85,2601.17227,2026-01-23,Hierarchical Informative Path Planning via Graph Guidance and Trajectory Optimization
+86,2505.00574,2025-05-01,Transition States Energies from Machine Learning: An Application to Reverse Water-Gas Shift on Single-Atom Alloys
+87,2406.18630,2024-06-26,Improving Hyperparameter Optimization with Checkpointed Model Weights
+88,2311.15207,2023-11-26,Efficient interpolation of molecular properties across chemical compound space with low-dimensional descriptors
+89,2610.36488,2026-10-27,Second-order Sinkhorn Geometry and $\sqrt{n}$-Inference
+90,2407.15961,2024-07-22,Benchmarking of quantum fidelity kernels for Gaussian process regression
+91,2610.35732,2026-10-26,Whittle--Matérn metrics and isotropic Gaussian processes on compact metric graphs
+92,2612.10838,2026-12-07,Additive Gaussian processes for two-way functional ANOVA: Application to a mineral flotation experiment
+93,2609.19891,2026-09-17,Online Adaptive Kernel Mixing for Gaussian Process Decision Making
+94,2401.09249,2024-01-17,Accurate Memory Kernel Extraction from Discretized Time Series Data
+95,2509.22868,2025-09-26,Neighborhood Sampling Does Not Learn the Same Graph Neural Network
+96,2411.18989,2024-11-28,Intrinsic Gaussian Process Regression Modeling for Manifold-valued Response Variable
+97,2312.07694,2023-12-12,GP+: A Python Library for Kernel-based learning via Gaussian Processes
+98,2602.15006,2026-02-16,Distributed Quantum Gaussian Processes for Multi-Agent Systems
+99,2505.09134,2025-05-14,Scaling Gaussian Process Regression with Full Derivative Observations
+100,2609.19083,2026-09-16,A General Kernel Framework for Non-CND Distance Measures Using |D|-Dimensional Sparse Landmark Embeddings
+101,2405.09989,2024-05-16,A Gaussian process model for chemoinformatics with application to the hazard classification of organic solvents
+102,2302.05828,2023-02-12,Graph Neural Network-Inspired Kernels for Gaussian Processes in Semi-Supervised Learning
+103,2402.03838,2024-02-06,Gaussian process regression with Sliced Wasserstein Weisfeiler-Lehman graph kernels
+104,2304.10372,2023-04-20,Statistical inference for Gaussian Whittle-Matérn fields on metric graphs
+105,2507.07948,2025-07-10,Physics-Informed Gaussian Process Inference of Liquid Structure from Scattering Data
+106,2402.06256,2024-02-09,Active Sparse Bayesian Committee Machine Potential for Isothermal-Isobaric Molecular Dynamics Simulations
+107,2407.08459,2024-07-11,Genus expansion for non-linear random matrix ensembles with applications to neural networks
+108,2611.14536,2026-10-13,Gaussian processes for real-time urban traffic estimation using a fleet of drones
+109,2612.02198,2026-12-01,On the validity of geodesic Matérn covariance functions on positive definite matrices
+110,2301.08836,2023-01-21,Scalable Gaussian Process Inference with Stan
+111,2512.09151,2025-12-09,IntegralGP: Volumetric estimation of subterranean geochemical properties in mineral deposits by fusing assay data with different spatial supports
+112,2601.07278,2026-01-12,Parametric Probabilistic Manifold Decomposition for Nonlinear Model Reduction
+113,2301.13088,2023-01-30,Stationary Kernels and Gaussian Processes on Lie Groups and their Homogeneous Spaces II: non-compact symmetric spaces
+114,2610.00196,2026-09-18,GPEC: Efficient Pre-LLM Gaussian Process Embedding Correction for Cardiac Video Caption Generation
+115,2601.05371,2026-01-08,The Kernel Manifold: A Geometric Approach to Gaussian Process Model Selection
+116,2306.06409,2023-06-10,Functional Causal Bayesian Optimization
+117,2302.03294,2023-02-07,Linear-scaling kernels for protein sequences and small molecules outperform deep learning while providing uncertainty quantitation and improved interpretability
+118,2603.17569,2026-03-18,Gaussian Process Limit Reveals Structural Benefits of Graph Transformers
+119,2612.21483,2026-12-14,Causal Bayesian Optimization with Mechanism-Adaptive Kernel Ensembles
+120,2610.22575,2026-10-15,Structure-Aware Spatial Kernels for Gaussian Process Distributed Port-Hamiltonian Systems
+121,2503.02630,2025-03-04,Weighted Euclidean Distance Matrices over Mixed Continuous and Categorical Inputs for Gaussian Process Models
+122,2309.08165,2023-09-15,To Predict or to Reject: Causal Effect Estimation with Uncertainty on Networked Data
+123,2509.03691,2025-09-03,Graph Random Features for Scalable Gaussian Processes
+124,2512.00170,2025-11-28,We Still Don't Understand High-Dimensional Bayesian Optimization
+125,2604.07416,2026-04-08,Bayesian Optimization for Mixed-Variable Problems in the Natural Sciences
+126,2403.07929,2024-03-01,Sketching the Heat Kernel: Using Gaussian Processes to Embed Data
+127,2306.05261,2023-06-08,Representing and Learning Functions Invariant Under Crystallographic Groups
+128,2511.06407,2025-11-09,Fast Riemannian-manifold Hamiltonian Monte Carlo for hierarchical Gaussian-process models
+129,2502.15408,2025-02-21,Probabilistic morphisms and Bayesian supervised learning
+130,2407.08086,2024-07-10,"The GeometricKernels Package: Heat and Matérn Kernels for Geometric Learning on Manifolds, Meshes, and Graphs"
+131,2311.10790,2023-11-17,Degeneration of kernel regression with Matern kernels into low-order polynomial regression in high dimension
+132,2508.10447,2025-08-14,BKP: An R Package for Beta Kernel Process Modeling
+133,2606.05907,2026-06-04,Knowledge Manifold: A Riemannian Geometric Framework for Semantic Mapping and Geodesic Analysis of Scientific Literature
+134,2307.11941,2023-07-21,Visibility graph-based covariance functions for scalable spatial analysis in non-convex domains
+135,2410.16716,2024-10-22,A class of modular and flexible covariate-based covariance functions for nonstationary spatial modeling
+136,2311.01198,2023-11-02,Gaussian Processes on Cellular Complexes
+137,2605.25452,2026-05-25,Different Statistical Perspectives for Understanding Generalisation in Graph Neural Networks
+138,2507.03560,2025-07-04,Simplifying Graph Kernels for Efficient
+139,2405.13342,2024-05-22,Scalable Bayesian inference for heat kernel Gaussian processes on manifolds
+140,2303.02444,2023-03-04,Calibrating Transformers via Sparse Gaussian Processes
+141,2310.11527,2023-10-17,Thin and Deep Gaussian Processes
+142,2602.16962,2026-02-18,A Machine-Learning Framework for Efficient Ring-Polymer Instanton Rate Calculations
+143,2605.18180,2026-05-18,Canonical Regularisation of Wide Feature-Learning Neural Networks
+144,2407.18807,2024-07-26,When narrower is better: the narrow width limit of Bayesian parallel branching neural networks
+145,2508.17730,2025-08-25,Gaussian Process Modeling with Genotype x Environment Kernels for Wheat Performance Prediction
+146,2407.09286,2024-07-12,Adaptive Bayesian Regression on Data with Low Intrinsic Dimensionality
+147,2510.01840,2025-10-02,"A reproducible comparative study of categorical kernels for Gaussian process regression, with new clustering-based nested kernels"

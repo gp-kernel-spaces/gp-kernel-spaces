@@ -1,0 +1,49 @@
+rank,arxiv,title,included,validity,note,page
+1,2501.14616,QuIP: Experimental design for expensive simulators with many Qualitative factors via Integer Programming,yes,cited,"exchangeable kernel, Qian et al. 2008",6
+2,2401.17898,Multitask methods for predicting molecular properties from heterogeneous data,no,,kernel on numerical features of molecules,
+3,2603.20962,Integrative Learning of Dynamically Evolving Multiplex Graphs and Nodal Attributes Using Neural Network Gaussian Processes with an Application to Dynamic Terrorism Graphs,no,,"graph is the output, kernel in time",
+4,2506.02337,Discovery of Probabilistic Dirichlet-to-Neumann Maps on Graphs,no,,"kernels on real inputs, one per edge",
+5,2611.18744,Neural Latent Gaussian Process for 3D reconstruction of Mouse Brain Lipids,no,,no kernel on structured inputs as a main ingredient (abstract),
+6,2308.04700,BOPIM: Bayesian Optimization for influence maximization on temporal networks,yes,proved,"Hamming kernel proved, Jaccard kernel cited",40
+7,2609.30150,Graph-Based Inference and Topology-Aware Multi-Agent Reinforcement Learning for Large-Scale Railway Network Management,yes,construction,spectral filter of the graph Laplacian times feature kernel,11
+8,2308.01295,A parsec-scale Galactic 3D dust map out to 1.25 kpc from the Sun,no,,no kernel on structured inputs as a main ingredient (abstract),
+9,2512.05092,Foundations of Diffusion Models in General State Spaces: A Self-Contained Introduction,no,,no kernel on structured inputs as a main ingredient (abstract),
+10,2302.14578,Interactive Segmentation as Gaussian Process Classification,no,,no kernel on structured inputs as a main ingredient (abstract),
+11,2506.04813,Distributional encoding for Gaussian process regression with qualitative inputs,yes,cited,"notes that Wasserstein substitution fails for d>1, uses d=1",9
+12,2405.16541,Variance-Reducing Couplings for Random Features,yes,construction,random features of graph node kernels,26
+13,2512.18066,Gradient-enhancement and Gradient Predictions for Deep Gaussian Process Modeling of Expensive Computer Experiments,no,,no kernel on structured inputs as a main ingredient (abstract),
+14,2511.07734,Global Optimization on Graph-Structured Data via Gaussian Processes with Spectral Representations,yes,proved,structured plus bulk kernel,18
+15,2308.15370,Multi-Response Heteroscedastic Gaussian Process Models and Their Inference,no,,no kernel on structured inputs as a main ingredient (abstract),
+16,2505.16755,Multi-Output Gaussian Processes for Graph-Structured Data,yes,GAP,any graph kernel is allowed inside the inverse width of a process convolution; false in general,5
+17,2306.03770,Graph Classification Gaussian Processes via Spectral Features,yes,construction,Gaussian kernel on spectral features,4
+18,2410.18424,A Causal Graph-Enhanced Gaussian Process Regression for Modeling Engine-out NOx,no,,kernel on real inputs after a neural network,
+19,2511.15822,Atlas Gaussian processes on restricted domains and point clouds,yes,GAP,"theorem for the exact heat kernel, applied to a simulated estimate",13
+20,2601.02305,Statistical Inference for Rates of Change in Spatial Processes over Riemannian Manifolds,yes,proved,spectral Matern construction; geodesic substitution explicitly avoided,2
+21,2506.06907,Uncertainty Estimation on Graphs with Structure Informed Stochastic Partial Differential Equations,yes,construction,function of the graph Laplacian,4
+22,2303.06799,Gaussian Process on the Product of Directional Manifolds,yes,GAP,"positive definiteness announced for follow-up work; true (sums, products, exponential)",6
+23,2609.09407,Balancing Expressivity and Overfitting in Quantum Gaussian Process Regression,no,,no kernel on structured inputs as a main ingredient (abstract),
+24,2409.10802,Bayesian Optimal Experimental Design for Robot Kinematic Calibration,no,,no kernel on structured inputs as a main ingredient (abstract),
+25,2310.08176,Infinite Width Graph Neural Networks for Node Regression/ Classification,yes,construction,infinite-width limit; role of the adjacency matrix discussed,10
+26,2604.27967,Differentiable latent structure discovery for interpretable forecasting in clinical time series,no,,no kernel on structured inputs as a main ingredient (abstract),
+27,2605.02409,Inducing Permutation Invariant Priors in Bayesian Optimization for Carbon Capture and Storage Applications,yes,CONDITIONAL,first coded GAP; recoded after an objection to a draft: validity claimed only under a stated condition and certified on finite designs (App. D),26
+28,2310.20581,Stochastic Gradient Descent for Gaussian Processes Done Right,no,,no kernel on structured inputs as a main ingredient (abstract),
+29,2412.09183,Dimensionality Reduction Techniques for Global Bayesian Optimisation,no,,no kernel on structured inputs as a main ingredient (abstract),
+30,2510.06181,Conformalized Gaussian processes for online uncertainty quantification over graphs,yes,construction,random features,2
+31,2601.00461,Laplacian Kernelized Bandit,yes,proved,kernel derived from a penalty,15
+32,2607.10167,Gaussian-process evidence for a stochastic-variability transition in the recovering corona of 1ES 1927+654,no,,no kernel on structured inputs as a main ingredient (abstract),
+33,2304.05528,Neural network Gaussian processes as efficient models of potential energy surfaces for polyatomic molecules,no,,kernel on real coordinates,
+34,2602.16328,A general framework for modeling Gaussian process with qualitative and quantitative factors,yes,construction,inner products of latent vectors or a standard kernel,9
+35,2609.31697,Video Captioning in Low-Light Conditions through Efficient Uncertainty-Aware Caption Correction,no,,no kernel on structured inputs as a main ingredient (abstract),
+36,2503.02978,Integrating Predictive and Generative Capabilities by Latent Space Design via the DKL-VAE Model,no,,no kernel on structured inputs as a main ingredient (abstract),
+37,2402.06525,Flexible Infinite-Width Graph Convolutional Neural Networks,yes,GAP,argument 'product of positive definite matrices' insufficient; conclusion true (geometric mean),25
+38,2505.17393,Spectral Mixture Bayesian Optimization for Heterogeneous Mixed-Variable Experimental Design,yes,construction,weighted exponentiated Hamming kernel,3
+39,2512.07329,Two-dimensional RMSD projections for reaction path visualization and validation,no,,no kernel on structured inputs as a main ingredient (abstract),
+40,2501.02565,Efficient Graph Condensation via Gaussian Process,yes,construction,inner products of propagated features,4
+41,2306.14916,Uncertainty Estimation for Molecules: Desiderata and Methods,yes,construction,kernel on learned representations,5
+42,2410.10546,Graph Classification Gaussian Processes via Hodgelet Spectral Features,yes,construction,kernel on spectral features,8
+43,2610.01910,Robot Learning on Discrete Surfaces: Theory and Applications,yes,CONDITIONAL,"first coded GAP; recoded after the second coding: limits stated on pp. 8 and 15. geodesic Gaussian kernel, length-scale checked on finite point sets",8
+44,2606.22601,Scalable Bayesian Additive Models for Stellar Flare Detection via Amortized Gaussian Process Inference and Hidden Markov Models,no,,no kernel on structured inputs as a main ingredient (abstract),
+45,2505.18072,Recovering Hidden Degrees of Freedom Using Gaussian Processes,no,,no kernel on structured inputs as a main ingredient (abstract),
+46,2302.02482,Continuously Indexed Graphical Models,no,,no kernel on structured inputs as a main ingredient (abstract),
+47,2511.20322,Modified Equations for Stochastic Optimization,no,,no kernel on structured inputs as a main ingredient (abstract),
+48,2301.12581,Intrinsic Bayesian Optimisation on Complex Constrained Domain,yes,GAP,"simulated heat kernel, validity of the estimate not discussed",3
