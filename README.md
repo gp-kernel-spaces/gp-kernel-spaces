@@ -1,4 +1,4 @@
-# Gaussian Process Kernels Should Be Designed in Several Spaces, Not One
+# No Kernel for Structured Inputs Without a Kernel Card
 
 Anonymous code and saved results. Python 3.11; `pip install -r requirements.txt`.
 
