@@ -4,7 +4,7 @@ import os
 import numpy as np
 
 D = {}
-for f in glob.glob("coverage/*.json"):
+for f in sorted(glob.glob("coverage/*.json")):
     D.setdefault(tuple(os.path.basename(f)[:-5].split("_")[:2]), []).append(json.load(open(f)))
 print({c: len(d) for c, d in D.items()})
 rng = np.random.default_rng(0)

@@ -91,3 +91,17 @@ for p in (1, 2):
                     s += abs(a - b) ** p
             K[i, j] = mp.exp(-(s ** (mp.mpf(1) / p)) / 100)
     print("three optional variables, p =", p, "min eig", mp.nstr(min(mp.eigsy(K, eigvals_only=True)), 3))
+
+# nested variables present according to a controlling variable with a small weight (Appendix A): the condition is theta + c >= 1/4 for q = 1
+r = np.random.default_rng(0)
+for q, th in ((1, 0.5), (1, 0.25), (1, 0.1), (2, 0.5), (2, 1)):
+    bad = 0
+    for _ in range(100):
+        m, U, z = r.integers(0, 4, 40), r.random((40, 3)), r.random(40)
+        P = np.arange(1, 4) <= m[:, None]
+        D = abs(z[:, None] - z) ** q + (0.05 * abs(m[:, None] - m)) ** q
+        for i in range(3):
+            p = P[:, i]
+            D = D + (p[:, None] & p) * abs(U[:, i][:, None] - U[:, i]) ** q + (p[:, None] ^ p) * th**q
+        bad += min(ev(np.exp(-t * D))[0] for t in T) < -1e-9
+    print("light controlling variable, q", q, "theta", th, ": designs with a negative eigenvalue", bad, "of 100")

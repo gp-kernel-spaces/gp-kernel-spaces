@@ -1,6 +1,6 @@
 """Public benchmarks. Protocol fixed before running.
 Problems: f1 (13 levels), f2 (10), beam (12), borehole (12), piston (15), definitions of Carpintero Perez et al. (2025);
-real data (UCI): cars (log price, make = 15 levels with >= 6 cars, 4 continuous inputs), servo (motor x screw = 25 levels, 2 continuous).
+real data (UCI): cars (log price, make = 15 levels with >= 6 cars, 4 continuous inputs), servo (motor x screw = 25 levels, of which 22 have enough points, 2 continuous).
 Training: 3 or 6 points per level (servo: 3 only); 20 replications; test: 300 new points, or the remaining rows.
 Model: constant mean, variance, noise ratio, one length-scale per continuous input (Gaussian kernel), all estimated by maximum likelihood with R.
 Families: CR, CRs (= signed, dim 1), F2 (dim 2), HH (angles). One start, L-BFGS-B, at most 150 iterations.
@@ -175,6 +175,9 @@ def chart(k, L):
     return f
 
 
+FITS = []  # one record per fit: convergence, iterations, objective, reason of the stop
+
+
 def fit(X, c, y, L, k, r, eta=1, lam=0, R0=None):
     p, n = X.shape[1], len(y)
     D2 = (X[:, None] - X[None]) ** 2
@@ -235,7 +238,9 @@ def fit(X, c, y, L, k, r, eta=1, lam=0, R0=None):
         v = s2 / torch.diagonal(Q)
         e = a / torch.diagonal(Q)
         loo = float((-0.5 * torch.log(2 * np.pi * v) - e**2 / 2 / v).mean())
-    return dict(R=R, t=t, C=C, mu=mu, a=a, s2=s2, loo=loo)
+    fit_info = dict(converged=bool(o.success), iterations=int(o.nit), objective=float(o.fun), stop=str(o.message))
+    FITS.append(dict(kernel=k, eta=eta, lam=lam, n=n, **fit_info))
+    return dict(R=R, t=t, C=C, mu=mu, a=a, s2=s2, loo=loo, **fit_info)
 
 
 def score(F, X, c, Xt, ct, yt):
@@ -318,7 +323,11 @@ if __name__ == "__main__":
     name, per, a, b = sys.argv[1], *map(int, sys.argv[2:5])
     for s in range(a, b):
         t = time.time()
+        FITS.clear()
         o = one(name, per, s)
+        H = os.path.dirname(os.path.abspath(__file__))
+        os.makedirs(H + "/bench_fits", exist_ok=True)
+        json.dump(FITS, open(H + f"/bench_fits/{name}_{per}_{s}.json", "w"))
         json.dump(
             o,
             open(os.path.dirname(os.path.abspath(__file__)) + f"/bench/{name}_{per}_{s}.json", "w"),

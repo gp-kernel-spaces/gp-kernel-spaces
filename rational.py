@@ -24,6 +24,9 @@ print(
     % (np.linalg.eigvalsh(np.exp(-S))[0], np.linalg.eigvalsh(np.exp(-(S**2)))[0])
 )
 r, t = F(9, 10), F(65, 100)
+assert 1 + 2 * r * r * t - 2 * r * r - t * t == F(21, 2000) and r**4 > t
+assert s(F(0), F(1)) > s(F(0), F(1, 2)) + s(F(1, 2), F(1))
+assert all(sum((p - q) ** 2 for p, q in zip(phi(a), phi(b))) == s(a, b) for a in Q for b in Q)
 print("det =", 1 + 2 * r * r * t - 2 * r * r - t * t, "| 0.9^4 =", r**4, "> 0.65:", r**4 > t)
 mp.mp.dps = 60
 n = 20
@@ -52,6 +55,7 @@ a = F(9, 10)
 b = a**4
 det3 = (1 - b) * (1 + b - 2 * a * a)
 det4 = (1 + 2 * a + b) * (1 - b) ** 2 * (1 - 2 * a + b)
+assert det3 > 0 and round(float(det4 / det3), 2) == -4.74
 print(
     "four directions: det of any three =", det3, "> 0 | variance of the fourth =", float(det4 / det3)
 )

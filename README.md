@@ -11,6 +11,10 @@ The `summary_*.py` scripts reproduce the reported numbers from the saved runs in
 - data/ : UCI Automobile (10.24432/C5B01C) and Servo (10.24432/C5Q30F)
 - robust.py, run_robust.py, summary_robust.py, robust/ : multi-start and wider grids (Appendix D.2)
 - coverage_six.py, coverage_six.csv : coverage and smallest eigenvalue for HH with six starting points (Appendix D.2). The script recomputes one data set and compares it with the saved values
+- convergence.py, convergence.csv, summary_convergence.py : the same fits with at most 150 and 3000 iterations (Section 4, Appendix D.2)
+- bench.py now also writes the convergence of every fit to bench_fits/ ; the saved runs of bench/ were made before this was added
+- figures/ : scripts of the figures
+- tests: `python check_props.py` and `python rational.py` stop with an error if a stated value or inequality fails
 - coverage.py, summary_coverage.py, coverage/ : coverage of the predictive intervals (Appendix D.2)
 - rational.py : exact checks for Sections 3.2, 3.5, 3.7 and 5 (rational arithmetic, 60-digit condition numbers)
 - order.py, summary_order.py, order/ : effect of the order of the categories (Section 3.4, Appendix D.2)
@@ -28,3 +32,6 @@ The `summary_*.py` scripts reproduce the reported numbers from the saved runs in
 - audit/frame.csv, audit/*.py : list of papers, and scripts that fetch and search the texts
 
 The codes concern what each paper reports about the validity of its kernel, in the version that was read. They do not judge the quality of the papers or of their results. Most of the kernels are valid.
+
+Where a file says that a protocol was written or fixed before a run, this is the statement of the authors; there is no dated registration.
+The audit scripts need the PDFs, which are not redistributed: frame.py writes frame.json, and fetch.py downloads the papers.

@@ -1,6 +1,6 @@
 """Predictive comparison. Protocol fixed before running.
 L=6 levels, 1 continuous input, known lengthscale .3, unit variance, noise .01 (all models share them; only R is estimated).
-Truths: signed (random rank-3), positive (CR matrix), groups (two anticorrelated groups, +-0.8). n=18 or 36; 40 data sets each.
+Truths: signed (random rank-3), positive (CR matrix), groups (two anticorrelated groups, +-0.8). n=18 or 36; 40 data sets each in this first script; the reported study (complement.py, ridge.py) uses 100.
 Models: CR(6 par.), F1(6), F2(12), F3(18), angles(15), one start each, analytic gradient, L-BFGS at most 10 or 200 iterations.
 offlog(15), the off-diagonal entries of log R, is defined below but was not used; no result is reported for it.
 Scores on 120 noisy test points: RMSE and mean negative log predictive density (NLPD). Oracle = true R.

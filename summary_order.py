@@ -7,7 +7,7 @@ import os
 import numpy as np
 
 D = {}
-for f in glob.glob("order/*.json"):
+for f in sorted(glob.glob("order/*.json")):
     D.setdefault("_".join(os.path.basename(f).split("_")[:2]), []).append(json.load(open(f)))
 print(len(D), "cases,", sum(map(len, D.values())), "data sets")
 rng = np.random.default_rng(0)
